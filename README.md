@@ -9,6 +9,7 @@ Projet de salle des coffres sur notre serveur Minecraft.
 | `Salle des coffres BETA.litematic` | Schéma Litematica de la salle (à placer dans `.minecraft/schematics`) |
 | `Salle des coffres BETA liste des matériaux.docx` | Liste des matériaux (Word) |
 | `Salle des coffres BETA liste des matériaux.pdf` | Liste des matériaux (PDF) |
+| `Salle des coffres BETA liste des matériaux.md` | Liste des matériaux (Markdown, lisible directement sur GitHub) |
 
 ## Téléchargement
 
