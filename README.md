@@ -40,9 +40,11 @@ Une immense **salle des coffres automatique** construite en survie sur notre ser
 
 <div align="center">
 
-<video src="assets/demo.mp4" poster="assets/poster.webp" autoplay loop muted playsinline width="100%"></video>
+![Démo animée de la salle des coffres automatique](assets/apercu.gif)
 
-[▶ Voir la vidéo originale (MP4 · 1,6 Mo)](assets/apercu.mp4)
+[▶ Voir la vidéo originale (MP4 · 1,6 Mo)](assets/apercu.mp4)  ·  [🖼️ Poster du build](assets/poster.webp)
+
+<sub>Démo de 1,5 s en boucle — la vidéo originale est en 1918 × 1078.</sub>
 
 </div>
 
@@ -54,7 +56,7 @@ Une immense **salle des coffres automatique** construite en survie sur notre ser
 | [`Salle des coffres FINAL - liste des matériaux.pdf`](Salle%20des%20coffres%20FINAL%20-%20liste%20des%20mat%C3%A9riaux.pdf) | Liste des matériaux — PDF prêt à imprimer, 9 pages, mise en page soignée |
 | [`Salle des coffres FINAL - liste des matériaux.docx`](Salle%20des%20coffres%20FINAL%20-%20liste%20des%20mat%C3%A9riaux.docx) | Liste des matériaux — Word modifiable |
 | [`Salle des coffres FINAL - liste des matériaux.md`](Salle%20des%20coffres%20FINAL%20-%20liste%20des%20mat%C3%A9riaux.md) | Liste des matériaux — Markdown (lisible directement sur GitHub) |
-| `assets/` | Photos et vidéo du build (aperçus WebP, vidéo MP4) |
+| `assets/` | Photos et vidéo du build (aperçus WebP, démo GIF, vidéo MP4) |
 
 ## 🚀 Installer le schéma
 
