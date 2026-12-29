@@ -1,40 +1,115 @@
 <div align="center">
 
+<a href="https://github.com/masira468633/salle-des-coffres-automatique"><img src="assets/logo-rosette-smp.webp" alt="Rosette SMP" width="460"></a>
+
 # ⛏️ Salle des coffres automatique
 
-**Schématique Minecraft · Version FINALE**
+**Un projet du serveur Minecraft 🌹 Rosette SMP**
 
-[![Version](https://img.shields.io/badge/version-FINALE-7C3AED?style=for-the-badge&labelColor=1E1630)](https://github.com/masira468633/salle-des-coffres-beta/releases)
-[![Litematica](https://img.shields.io/badge/Litematica-v7-4C1D95?style=for-the-badge&labelColor=1E1630)](https://modrinth.com/mod/litematica)
+[![Rosette SMP](https://img.shields.io/badge/Rosette%20SMP-serveur%20Minecraft-7C3AED?style=for-the-badge&labelColor=1E1630)](https://github.com/masira468633/salle-des-coffres-automatique)
+[![Version](https://img.shields.io/badge/version-FINALE-F5B942?style=for-the-badge&labelColor=1E1630)](https://github.com/masira468633/salle-des-coffres-automatique/releases/tag/v1.0-final)
 [![Matériaux](https://img.shields.io/badge/materiaux-106%20types%20%C2%B7%2099%20044%20objets-8B5CF6?style=for-the-badge&labelColor=1E1630)](Salle%20des%20coffres%20FINAL%20-%20liste%20des%20mat%C3%A9riaux.pdf)
-[![Dimensions](https://img.shields.io/badge/dimensions-185x138x224-F5B942?style=for-the-badge&labelColor=1E1630)](Salle%20des%20coffres%20automatique%20FINAL.litematic)
+[![Dimensions](https://img.shields.io/badge/dimensions-185x138x224-4C1D95?style=for-the-badge&labelColor=1E1630)](Salle%20des%20coffres%20automatique%20FINAL.litematic)
 
-**Liste des matériaux :** [📄 PDF](Salle%20des%20coffres%20FINAL%20-%20liste%20des%20mat%C3%A9riaux.pdf) · [📝 Word](Salle%20des%20coffres%20FINAL%20-%20liste%20des%20mat%C3%A9riaux.docx) · [📑 Markdown](Salle%20des%20coffres%20FINAL%20-%20liste%20des%20mat%C3%A9riaux.md)
+**Liste des matériaux :** [📄 PDF](Salle%20des%20coffres%20FINAL%20-%20liste%20des%20mat%C3%A9riaux.pdf) · [📝 Word](Salle%20des%20coffres%20FINAL%20-%20liste%20des%20mat%C3%A9riaux.docx) · [📑 Markdown](Salle%20des%20coffres%20FINAL%20-%20liste%20des%20mat%C3%A9riaux.md) · [📦 Release FINALE](https://github.com/masira468633/salle-des-coffres-automatique/releases/tag/v1.0-final)
 
-<a href="assets/apercu-exterieur.webp"><img src="assets/apercu-exterieur.webp" alt="Aperçu extérieur de la salle des coffres automatique" width="100%"></a>
+<a href="assets/hero-exterieur.webp"><img src="assets/hero-exterieur.webp" alt="Vue extérieure de la salle des coffres automatique de Rosette SMP au coucher du soleil" width="100%"></a>
+
+<sub>La salle des coffres automatique de <b>Rosette SMP</b> — vue extérieure au coucher du soleil.</sub>
 
 </div>
 
-> [!NOTE]
-> Cette **version FINALE** remplace la BETA : **99 044 objets** pour **106 types de matériaux** (contre 96 115 objets et 94 types), avec un système de tri renforcé, des rails, des pistons, des observateurs et de nouveaux blocs décoratifs.
+## 🌹 Bienvenue sur Rosette SMP
 
-## ✨ Le projet
+Sur **Rosette SMP**, notre serveur Minecraft, nous avons construit une immense **salle des coffres automatique** : un complexe en croix de **185 × 138 × 224 blocs** autour d’un hall central, avec **deux ailes de salles de coffres**, un **trading hall** pour les échanges avec les villageois, une **salle secrète « porte-armure »** cachée derrière une porte et un **four automatique** en redstone tout en haut du build.
 
-Une immense **salle des coffres automatique** construite en survie sur notre serveur Minecraft : une salle centrale en ardoise des abîmes, quatre ailes de stockage, un dôme de verre violet, des colonnes à bulles et tout un réseau d’entonnoirs, de redstone et de rails pour trier et acheminer les objets.
+Tout le système de coffres profite d’un **rangement automatique**, et le four du haut prend automatiquement en charge **tous les objets qui peuvent être cuits**. Ce dépôt contient le schéma Litematica final, la liste complète des matériaux (PDF, Word, Markdown) et les aperçus du build.
 
 | 📦 Objets à réunir | 🧱 Types de matériaux | 📐 Dimensions | 🎒 Piles de 64 | 🗂️ Catégories |
 | ---: | ---: | ---: | ---: | ---: |
 | **99 044** | **106** | **185 × 138 × 224** | **≈ 1 546** | **7** |
 
-## 📸 Aperçu du build
+## 🗺️ Visite guidée du build
+
+| 🧩 Élément | ✨ Ce qu’il faut savoir |
+| --- | --- |
+| 🧭 **Hall central** | Le carrefour en bois et ardoise des abîmes qui relie les 4 ailes du complexe. |
+| 🗄️ **2 ailes de salles de coffres** | Le stockage du serveur, avec un **rangement automatique** des objets. |
+| 🧑‍🌾 **Trading hall** | Une aile dédiée aux échanges avec les villageois. |
+| 🚪 **Salle secrète « porte-armure »** | Une salle cachée derrière une porte, dans une ambiance améthyste et verre violet. |
+| 🔥 **Four automatique** | En haut du build : un système en redstone qui cuit tout seul les objets qui peuvent être cuits. |
+
+### 🧭 Le hall central
 
 <table>
 <tr>
-<td width="34%"><a href="assets/apercu-salle-des-coffres.webp"><img src="assets/apercu-salle-des-coffres.webp" alt="Salle des coffres vue du dessus avec le puits en améthyste"></a></td>
-<td width="33%"><a href="assets/apercu-interieur.webp"><img src="assets/apercu-interieur.webp" alt="Vue intérieure de la salle centrale en ardoise des abîmes"></a></td>
-<td width="33%"><a href="assets/apercu-couloir.webp"><img src="assets/apercu-couloir.webp" alt="Couloir des coffres bordé de lanternes"></a></td>
+<td width="50%" align="center"><a href="assets/hall-central.webp"><img src="assets/hall-central.webp" alt="Le hall central de la salle des coffres vu vers le haut"></a><br><sub><b>Le hall central vu vers le haut</b> — le carrefour des 4 ailes.</sub></td>
+<td width="50%" align="center"><a href="assets/vue-aerienne.webp"><img src="assets/vue-aerienne.webp" alt="Vue aérienne du complexe en croix de la salle des coffres"></a><br><sub><b>Vue aérienne</b> — le complexe en croix, avec le four automatique sur le côté gauche.</sub></td>
 </tr>
 </table>
+
+### 🗄️ Les deux ailes de salles de coffres
+
+<table>
+<tr>
+<td width="50%" align="center"><a href="assets/salle-des-coffres-1.webp"><img src="assets/salle-des-coffres-1.webp" alt="Allée de la salle des coffres avec ses rangées de coffres et ses lanternes en chaîne"></a><br><sub><b>Salle des coffres</b> — rangées de coffres et lanternes en chaîne.</sub></td>
+<td width="50%" align="center"><a href="assets/salle-des-coffres-2.webp"><img src="assets/salle-des-coffres-2.webp" alt="Autre allée de la salle des coffres en ardoise des abîmes"></a><br><sub><b>Salle des coffres</b> — allée en ardoise des abîmes.</sub></td>
+</tr>
+</table>
+
+Deux ailes entières sont dédiées au stockage. Le système de coffres repose sur un **rangement automatique** : les objets sont acheminés par le réseau du build puis rangés sans avoir à fouiller des centaines de coffres.
+
+### 🧑‍🌾 Le trading hall
+
+<a href="assets/trading-hall.webp"><img src="assets/trading-hall.webp" alt="Le trading hall : allée centrale bordée d’étals pour les échanges avec les villageois"></a>
+
+<sub><b>Le trading hall</b> — l’aile réservée aux échanges avec les villageois.</sub>
+
+Une aile complète est consacrée au commerce avec les villageois : un véritable **trading hall** intégré au complexe, dans le même style d’ardoise des abîmes et de bois de sapin que le reste du build.
+
+### 🚪 La salle secrète « porte-armure »
+
+<a href="assets/salle-secrete.webp"><img src="assets/salle-secrete.webp" alt="La salle secrète porte-armure : arches en ardoise des abîmes, améthystes et verre violet"></a>
+
+<sub><b>La salle secrète « porte-armure »</b> — cachée derrière une porte, entre améthyste et verre violet.</sub>
+
+Cachée derrière une porte, la **salle secrète « porte-armure »** tranche avec le reste du complexe : arches d’ardoise des abîmes, éclats d’améthyste suspendus et lueur violette du verre teinté.
+
+### 🔥 Le four automatique
+
+<a href="assets/four-automatique.webp"><img src="assets/four-automatique.webp" alt="Le four automatique en redstone installé en haut du build : observateurs, pistons, entonnoirs et flux d’eau"></a>
+
+<sub><b>Le four automatique</b> — installé en haut du build, il prend automatiquement tous les objets qui peuvent être cuits.</sub>
+
+Tout en haut du complexe, un imposant système en redstone sert de **four automatique** : il prend automatiquement en charge **tous les objets qui peuvent être cuits**. On y retrouve les blocs de la liste des matériaux : fours, fumoirs et hauts fourneaux, observateurs, pistons, entonnoirs, rails propulsés, glace bleue, sable des âmes, shroomlights et tout le réseau de redstone.
+
+### 🌅 Autres angles
+
+<table>
+<tr>
+<td width="33%" align="center"><a href="assets/exterieur-2.webp"><img src="assets/exterieur-2.webp" alt="Le complexe vu du ciel sous un autre angle"></a></td>
+<td width="33%" align="center"><a href="assets/exterieur-3.webp"><img src="assets/exterieur-3.webp" alt="Vue extérieure rapprochée du complexe"></a></td>
+<td width="34%" align="center"><a href="assets/dameus6519-en-jeu.webp"><img src="assets/dameus6519-en-jeu.webp" alt="Dameus6519 en jeu, son skin noir et une améthyste à la main"></a></td>
+</tr>
+<tr>
+<td align="center"><sub>Vue aérienne — autre angle.</sub></td>
+<td align="center"><sub>Vue rapprochée du complexe.</sub></td>
+<td align="center"><sub><b>Dameus6519</b> en jeu, améthyste à la main.</sub></td>
+</tr>
+</table>
+
+## 👥 L’équipe du build
+
+<table>
+<tr>
+<td width="33%" align="center"><img src="assets/equipe-le-doliprane.webp" alt="Skin de Le_Doliprane" width="190"><br><br><b>Le_Doliprane</b><br><sub>🏗️ Build</sub></td>
+<td width="33%" align="center"><img src="assets/equipe-dameus6519.webp" alt="Skin de Dameus6519" width="190"><br><br><b>Dameus6519</b><br><sub>🏗️ Build</sub></td>
+<td width="34%" align="center"><img src="assets/equipe-masira1.webp" alt="Skin de masira1" width="190"><br><br><b>masira1</b><br><sub>🌹 Admin Rosette SMP · serveur, plugins, exports Litematica &amp; technique</sub></td>
+</tr>
+</table>
+
+- **Le_Doliprane** et **Dameus6519** sont les deux buildeurs du complexe : c’est eux qui ont construit la salle des coffres automatique, ses 4 ailes et le four automatique.
+- **masira1** s’occupe du serveur **Rosette SMP**, de l’export en schématique Litematica, des plugins et de tout ce qui touche au serveur et à la technique — avec un petit coup de main sur le build.
 
 ## 🎬 Vidéo du build
 
@@ -44,26 +119,9 @@ Une immense **salle des coffres automatique** construite en survie sur notre ser
 
 [▶ Voir la vidéo originale (MP4 · 1,6 Mo)](assets/apercu.mp4)  ·  [🖼️ Poster du build](assets/poster.webp)
 
-<sub>Démo de 1,5 s en boucle — la vidéo originale est en 1918 × 1078.</sub>
+<sub>Démo aérienne de 1,5 s en boucle — la vidéo originale est en 1918 × 1078.</sub>
 
 </div>
-
-## 📦 Contenu du dépôt
-
-| Fichier | Description |
-| --- | --- |
-| [`Salle des coffres automatique FINAL.litematic`](Salle%20des%20coffres%20automatique%20FINAL.litematic) | Schéma Litematica v7 de la salle (à placer dans `.minecraft/schematics`) |
-| [`Salle des coffres FINAL - liste des matériaux.pdf`](Salle%20des%20coffres%20FINAL%20-%20liste%20des%20mat%C3%A9riaux.pdf) | Liste des matériaux — PDF prêt à imprimer, 9 pages, mise en page soignée |
-| [`Salle des coffres FINAL - liste des matériaux.docx`](Salle%20des%20coffres%20FINAL%20-%20liste%20des%20mat%C3%A9riaux.docx) | Liste des matériaux — Word modifiable |
-| [`Salle des coffres FINAL - liste des matériaux.md`](Salle%20des%20coffres%20FINAL%20-%20liste%20des%20mat%C3%A9riaux.md) | Liste des matériaux — Markdown (lisible directement sur GitHub) |
-| `assets/` | Photos et vidéo du build (aperçus WebP, démo GIF, vidéo MP4) |
-
-## 🚀 Installer le schéma
-
-1. Installe **[Litematica](https://modrinth.com/mod/litematica)** et **[MaLiLib](https://modrinth.com/mod/malilib)** (Fabric).
-2. Copie `Salle des coffres automatique FINAL.litematic` dans `.minecraft/schematics`.
-3. En jeu, appuie sur **M** pour ouvrir Litematica, puis charge le schéma (`Load Schematic`).
-4. Place-le avec la baguette Litematica et vérifie la liste des blocs manquants depuis le menu.
 
 ## 📋 Liste des matériaux en bref
 
@@ -209,6 +267,23 @@ Le détail complet est dans le **[PDF](Salle%20des%20coffres%20FINAL%20-%20liste
 
 </details>
 
+## 📦 Contenu du dépôt
+
+| Fichier | Description |
+| --- | --- |
+| [`Salle des coffres automatique FINAL.litematic`](Salle%20des%20coffres%20automatique%20FINAL.litematic) | Schéma Litematica v7 de la salle (à placer dans `.minecraft/schematics`) |
+| [`Salle des coffres FINAL - liste des matériaux.pdf`](Salle%20des%20coffres%20FINAL%20-%20liste%20des%20mat%C3%A9riaux.pdf) | Liste des matériaux — PDF prêt à imprimer, 9 pages, mise en page soignée |
+| [`Salle des coffres FINAL - liste des matériaux.docx`](Salle%20des%20coffres%20FINAL%20-%20liste%20des%20mat%C3%A9riaux.docx) | Liste des matériaux — Word modifiable |
+| [`Salle des coffres FINAL - liste des matériaux.md`](Salle%20des%20coffres%20FINAL%20-%20liste%20des%20mat%C3%A9riaux.md) | Liste des matériaux — Markdown (lisible directement sur GitHub) |
+| `assets/` | Logo Rosette SMP, photos du build, skins de l’équipe, démo GIF et vidéo MP4 |
+
+## 🚀 Installer le schéma
+
+1. Installe **[Litematica](https://modrinth.com/mod/litematica)** et **[MaLiLib](https://modrinth.com/mod/malilib)** (Fabric).
+2. Copie `Salle des coffres automatique FINAL.litematic` dans `.minecraft/schematics`.
+3. En jeu, appuie sur **M** pour ouvrir Litematica, puis charge le schéma (`Load Schematic`).
+4. Place-le avec la baguette Litematica et vérifie la liste des blocs manquants depuis le menu.
+
 ## 🧠 Notes utiles
 
 - **💧 Eau** — 46 sources + 20 blocs immergés = **66 placements**. Un seul seau suffit depuis une source infinie ; l’eau qui coule, les chutes d’eau et les 12 blocs de colonnes à bulles ne sont pas comptés.
@@ -219,10 +294,11 @@ Le détail complet est dans le **[PDF](Salle%20des%20coffres%20FINAL%20-%20liste
 - **⛏️ Survie** — les 12 blocs de bedrock ne sont pas obtainables ; le minerai de diamant, les amas d’améthyste et les blocs d’herbe demandent **Toucher de soie**.
 - **🔢 Conversions** — un grand coffre = 2 coffres · 48 dalles doubles en sapin = 96 dalles (→ 234 au total) · 54 blocs de 4 bougies = 216 bougies (→ 494 au total).
 - **🧱 Piles** — comptées par 64 uniquement pour les objets empilables ; les seaux d’eau et de lave ne s’empilent pas. Les pancartes s’empilent par 16 en jeu (4 unités, aucune pile entamée).
+- **📖 Liste complète** — toutes les notes (méthode de comptage, blocs techniques exclus, conversions) sont détaillées dans le PDF, le Word et le Markdown.
 
 ## 🆕 Nouveautés de la version FINALE
 
-Par rapport à la BETA (**96 115 → 99 044 objets**, **94 → 106 types**) :
+La version FINALE remplace la BETA (**96 115 → 99 044 objets**, **94 → 106 types**) :
 
 - **Nouveaux blocs** : 781 verre blanc, 64 observateurs, 64 pistons + 80 pistons collants, 116 rails propulsés + 4 rails, 17 droppers, 2 fabricateurs, 15 fours, 12 lampes de redstone, 9 glaces bleues, 3 sables des âmes, 84 bambous, 1 tapis blanc, 3 pancartes en chêne.
 - **Tri renforcé** : +298 entonnoirs (2 293), +9 coffres (3 049), +116 poudres de redstone (795), +12 répéteurs (240), +2 comparateurs (165), +16 blocs de redstone (17).
@@ -231,10 +307,13 @@ Par rapport à la BETA (**96 115 → 99 044 objets**, **94 → 106 types**) :
 
 ## 📜 Crédits
 
-Schéma et build : **masira1** · Liste des matériaux générée le 29 décembre 2026 à partir du fichier `.litematic` final (Litematica v7).
+- **Serveur & logo** : **Rosette SMP** 🌹
+- **Build** : **Le_Doliprane** & **Dameus6519**
+- **Admin, serveur, plugins, export Litematica & technique** : **masira1** (avec un petit coup de main sur le build)
+- **Liste des matériaux** : générée le 29 décembre 2026 à partir du fichier `.litematic` final (Litematica v7 · Minecraft data version 5141)
 
 <div align="center">
 
-**Bon build !** 💜
+**Rosette SMP** 🌹 · Salle des coffres automatique · Version FINALE
 
 </div>

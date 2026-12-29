@@ -1,6 +1,8 @@
-# ⛏️ Salle des coffres automatique — Liste des matériaux
+# 🌹 Rosette SMP — Salle des coffres automatique : liste des matériaux
 
-**Version FINALE** · Schématique Litematica de **masira1** · `185 × 138 × 224` blocs · Liste établie le **29 décembre 2026**
+**Version FINALE** · Serveur Minecraft **Rosette SMP** · `185 × 138 × 224` blocs · Liste établie le **29 décembre 2026**
+
+**Build :** Le_Doliprane & Dameus6519 · **Admin, serveur, plugins, export Litematica & technique :** masira1
 
 > **99 044 objets** pour **106 types de matériaux** · **1 513 piles pleines + 2 145 objets restants** · soit **≈ 1 546 piles de 64 + 33 objets** (hors seaux non empilables).
 
@@ -321,4 +323,4 @@ Tous les matériaux, triés par quantité décroissante (à quantité égale, or
 | Bloc de redstone rangé dans l’étagère (en plus des 16 posés) | +1 |
 | **Total à réunir** | **99 044 objets** |
 
-*Document généré le 29 décembre 2026 à partir du fichier `Salle des coffres automatique FINAL.litematic` (Litematica v7, Minecraft data version 5141).*
+*Document généré le 29 décembre 2026 pour **Rosette SMP** à partir du fichier `Salle des coffres automatique FINAL.litematic` (Litematica v7, Minecraft data version 5141) — Build : Le_Doliprane & Dameus6519 · Admin & technique : masira1.*
